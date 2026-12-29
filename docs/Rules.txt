@@ -1,0 +1,135 @@
+Setup
+
+    Flip the gameboard to the Mild Mile side, and place it in the middle of the table. 
+    Find all of the gold trophies and silver rosette chips and place them in separate stacks. You should place the trophies and rosette chips in order with the most valuable one on the bottom of each stack. 
+    Place all of the stars in a pile in the middle of the table.
+    Shuffle all of the racer cards. Place the deck of cards facedown on the table. 
+    Place all of the racers on the table. 
+    Everyone takes a die. 
+
+Setting up Magical Athlete
+Recruiting Your Team
+
+The game begins with the players choosing their four racers for the game. 
+
+Flip over a number of cards equal to double the number of players. If you are only playing with two players, the rules change some so you should check out the Two Player Game section below.
+
+    3 players - 6 cards
+    4 players - 8 cards
+    5 players - 10 cards
+    6 players - 12 cards
+
+All of the players roll their die. The player that rolls the highest number, gets to make the first pick of the racers that are face up on the table. If there is a tie, the player with the next highest roll gets to make the first pick. Should all of the players roll the same number, all of the players will roll again. 
+
+Magical Athlete uses a snake draft. Starting with the first player, each player picks one of the face up racers to join their team. After the first player picks their first racer, the player on their left chooses their first racer. This continues until all of the players have chosen one racer. The last player to choose a racer then gets to pick another racer. They will end up picking two racers in a row. The players will then take turns choosing the remaining racers in a counterclockwise direction. 
+Players choosing their racers
+These are the eight racers that the players will choose from in the first draft. Each player in turn will choose one racer. After everyone has chosen a racer, the players will choose another racer in the reverse order. All of the players will end up with two racers.
+
+Once everyone has two racers, you will repeat all of the above steps again with new racers. The player to the left of the player that chose first in the first draft, gets to make the first pick in the second draft. The players will choose more racers in the same way as the first draft.
+
+If you want a simpler method for choosing racers, all of the players can randomly draw four racers that they will use for the game.  
+Racing
+
+Before the first race all of the players will roll their die to determine who gets to start the first race.
+
+After the first player is chosen, all of the players choose which of their four racers they will use in the first race. When you have chosen which racer you want to use, you will place the corresponding card facedown. This is so other players can't make their decision based on what you chose. Each racer can only be used in one race. Later races are worth more points than earlier races.
+
+When everyone has chosen their racer, everyone reveals their card at the same time. Each player takes the token that matches their chosen racer and places it on the Start space. 
+The players picking their racer for the first race
+Each player has chosen their racer for the first race. They place the token for the corresponding racer on the Start space. The player that rolled highest on their die starts the first race.
+
+On your turn you will begin by rolling your die and moving your token forward the corresponding number of spaces on the track. This is your "main move".
+Moving a racer
+The player controlling Huge Baby rolled a three on the die. They move their token forward three spaces.
+
+After you use your main move, check your racers special power along with the special powers of the other player's racers. Each special power is triggered when certain things happen. If your special power is triggered, you will use it after the main move is completed (unless the power says otherwise). Normally a special power has to be applied. If the special power says that you "can" use it, it is optional and you can choose not to use it. 
+Use a special power
+The Huge Baby's special power is that if another racer is on their space, the other racer is moved back one space. Therefore the Heckler is moved back to the space behind the Huge Baby.
+
+It is possible that multiple special powers can activate at the same time. The order in which the special powers will activate are as follows.
+
+    Ability of space that the current racer landed on. 
+    The special power of the current player.
+    The special powers of other players moving in a clockwise direction of the current player. 
+
+After you have completed your main move and any special powers that activated, your turn ends. The player on your left/clockwise takes the next turn. 
+Terms
+
+Due to the special powers, there are some terms you need to be familiar with because they are referred to in some of the special powers. 
+
+Ahead/Behind: A racer is ahead of another if they are on a space closer to the finish line than the other racer. A racer is behind another racer if they are on a space closer to the Start space. If two racers are on the same space, they are neither ahead or behind the other racer on the same space.
+
+Alone: A racer is alone if there are no other tokens on their space. 
+
+Last Place: The racer closest to the Start space is in last place. 
+
+Leads: The racer that is closest to the finish line is in the lead. This does not include any racers that have already crossed the finish line. 
+
+Main Move: Your main move is when you roll the die at the beginning of your turn and then move your racer the corresponding number of spaces. 
+
+Moves: A move happens whenever a racer changes their current space due to their main move, a power, or any other situation that specifically says "move". Should a racer ever move 0 spaces, it doesn't trigger a power that is based on movement. 
+
+Passing: When a racer starts their move behind another race and ends the move ahead of them. 
+
+Sharing a Space: Two racers only share a space if they are both stopped on the space at the same time. If a racer moves through a space but keeps moving past it, it does not count as the two racers sharing a space. Basically if two racers only temporarily are on the same space, it does not count as sharing a space.
+
+Space: Each square on the gameboard is considered a space. The Start and finish line count as spaces. Anything past the finish line does not count as a space.
+
+Stopping on a Space: A racer only stops on a space when their movement is finished. Any spaces you move through while moving, do not count as stopping on the space. 
+
+Trips: When a racer is tripped, they will miss their next main move. To indicate that a racer has tripped, when you are completely finished with the movement you will lay your racer token face down on the gameboard. You can still move the racer token due to powers and your racer power can still activate when tripped. Being tripped doesn't end your current turn. You could still end up moving due to other powers. On your next turn you won't roll your die. You will only be able to move based on powers. After you complete your tripped turn, on your next main move you will turn your token back upright to show that you have recovered. 
+A racer trips
+The Centaur just passed the Banana. This triggers the Banana's special power which trips the Centaur. The Centaur is laid down on the board to show that it has tripped. The Centaur does not get to roll the die for their main roll on their next turn.
+
+Warp: When a racer warps, you move the character to the new space. This does not count as moving to trigger powers, passing other racers, and other things. 
+Board Spaces
+
+The gameboard has a couple of unique spaces. When you stop on one of these spaces, you will take a special action. 
+Arrow space
+
+Arrows: When you stop on an arrow space, you will move the racer the corresponding number of spaces in the direction of the arrow. This counts as a separate move and does not count as your main move. 
+Trip space
+
+Trip: Should you stop on this space, the character trips. Place your token so it is face down on the board. Treat the character like it tripped (see above).
+Star space
+
+Star: When you land on a Star space, you will take one of the bronze stars. Each bronze star is worth one point. 
+Special Circumstances
+
+There are a couple special circumstances that can happen in the game. You will handle these special circumstances as follows:
+
+If you ever have to reroll your die, you will treat your previous roll as if it didn't happen. The reroll action does trigger Scoocher's power though. If you can reroll, you can only roll the die you most recently rolled. 
+
+A power related to stopping on a space together will still trigger if both racers arrive on the space at the same time. 
+
+Moving 0 spaces does not count as moving. 
+
+Any powers that activate at a specific time, can only be used once per turn. 
+
+Once a racer crosses the finish line, their special power no longer impacts the race unless the power specifically says that it does. 
+
+Should you ever encounter an infinite loop due to special powers (Scoocher stopping on the Huge Baby's space), you will complete the loop once in the order it takes place. You will then end the loop. Some powers can lead to them triggering multiple times. This does not count as an infinite loop, so you will complete them. 
+
+If the remaining racers make it impossible for anyone to reach the finish line, the current race ends immediately. None of the remaining racers receive the remaining points for first and/or second place. 
+End of Race
+
+A race ends when two racers have crossed the finish line. When the second racer crosses the finish line, the race ends immediately. 
+
+The player whose racer was the first to cross the finish line takes the top trophy chip from the stack. The player whose racer was second to cross the finish line, takes the top silver rosette chip from the stack. 
+Winners of race
+The Huge Baby was the first to cross the finish line so they receive the three point trophy. The Centaur was second to cross the finish line, so they earn the one point silver ribbon.
+
+All of the racer cards and tokens are removed from the board. You can return them to the box since they won't be used for the rest of the game. 
+
+Flip over the gameboard to the other side since the next race will use the other side of the board. If the board was on the Mild side, it will switch to the Wild side for the next race. If it was on the Wild Side, it will switch to the Mild side. 
+
+Players can agree to handle which side of the board to use differently if they want. You can choose to either play all of the races on the same track, or you can alter the tracks in a different order. If players want to order the tracks in any way other than Mild, Wild, Mild, Wild; all of the players have to agree before you start the game. 
+
+To prepare for the next race, all of the player's choose one of their racers that they will use for the next race. Like the previous race, all of the players will reveal their cards at the same time. Each player places their chosen racer on the Start space. 
+
+The player whose racer was last (furthest from the finish line) starts the next race. If one or more racers were eliminated in the last race, the player who was eliminated first starts the next race. You will then play the next race in the same way as the previous race. 
+Winning the Game
+
+The game ends once you complete all four races. 
+
+Each player counts up the points on the chips they earned in the four races. The player with the most points, wins the game. If there is a tie, the tied players share the victory. 

@@ -1,0 +1,244 @@
+Racers
+
+Magical Athlete includes 36 different racers. Each of these racers have a different ability that can impact the race.
+Alchemist
+
+Should you ever roll a one or two for your main move, you can move four spaces instead. This is an optional power. You can choose to move the amount you rolled instead of the four spaces. 
+Using the Alchemist's ability
+The Alchemist player rolled a two on their die. They decide to use their power to move four spaces instead of two.
+Baba Yaga
+
+Anytime another racer stops on the Baba Yaga's space, they will trip. Should the Baba Yaga ever land on a space that has another racer(s) on it, those other racers also trip. 
+Using the Baba Yaga's power
+The Baba Yaga stopped on a space that already had the Alchemist on it. Using their power, the Baba Yaga player trips the Alchemist.
+
+If the Baba Yaga shares a space with the Duelist, the two racers will still duel. No matter the outcome of the duel, the Duelist will trip. 
+
+The Hypnotist can cast their spell on the Baba Yaga, but they will still trip. 
+Banana
+
+Any racer that passes the Banana will trip. 
+Using the Banana's power
+The Blimp racer just passed the Banana. The Banana's ability trips the Blimp.
+Blimp
+
+Before you start your turn, check to see where the Blimp is on the track. If they don't start their turn past the second corner of the track, they will add three to their main move. Once they start their turn on the second turn or past it, they subtract one from their main move. 
+Using the Blimp's power
+The Blimp has not yet reached the second corner (space 15). Therefore they will add three to their main move.
+Centaur
+
+Whenever a Centaur passes a racer, they move back two spaces. 
+Using the Centaur's power
+The Centaur just passed M.O.U.T.H. They will move M.O.U.T.H. back two spaces.
+
+A racer can never be knocked back further than the Start space. 
+Cheerleader
+
+Before you make your main move, you can choose to move the racer in last place forward two spaces. If you choose to use this ability, you also get to move the cheerleader forward one space. 
+Cheerleader's power
+Before they take their main move, the Cheerleader can choose to move the racer in last place forward two spaces. If they move them forward, they move forward one space themselves.
+
+Should there be multiple racers tied for last place, they will all move forward if you choose to use the ability. The cheerleader still only moves forward one space. 
+
+Should the cheerleader be in last place, they will first move forward two spaces. They will then move forward another space due to using the power. 
+Coach
+
+Every racer on the Coach's space gets to move +1 on their main move. The Coach also gets to add one to their roll for their main move. 
+Coach's ability
+If it is the Party Animal's turn, they get to add one to their main move since they are on the same space as the Coach. If it is the Coach's turn, they get to add one to their move.
+Copy Cat
+
+Look for the racer that is in the lead. The Copy Cat's power becomes the power of the racer that is in the lead. This power applies even when it is not the Copy Cat's turn.
+Using the Copy Cat power
+The Centaur is currently in first place. At this time the Copy Cat will have the same power as the Centaur.
+
+If there are two or more racers tied for the lead, the player who controls the Copy Cat gets to pick which power they want. Once you have chosen one of the powers, you can't switch to the other in the middle of your action.
+
+If there is ever a contradiction between the Copy Cat and the racer they are copying, the racer they copy takes priority. 
+
+The Copy Cat cannot copy "before my race" powers. 
+Dicemonger
+
+When Dicemonger is in a race, any racer can reroll their die for their main roll. If any racer other than Dicemonger chooses to reroll their die, the Dicemonger gets to move forward one space. The Dicemonger moves before the other racer moves.
+Dicemonger power
+One of the other racers rolled a one on their die. They decide to reroll their die. The Dicemonger gets to move forward one space.
+Duelist
+
+When another racer shares a space with the Duelist, the player controlling the Duelist can shout out "Duel". The player that controls the Duelist and the other player both roll their die. Whoever rolls higher gets to move forward two spaces. If both players roll the same number, the Duelist gets to move forward the two spaces. 
+Starting a duel
+The Duelist shares a space with the Dicemonger. They call for a duel. The Duelist rolls a three while the Dicemonger rolls a two. Since the Duelist rolled higher, they get to move forward two spaces.
+
+The Duelist can end up dueling multiple times in the same turn. They can initiate a duel even when it is not their turn. Whenever the Duelist shares a space with another racer, they can immediately call for the duel. The Duelist cannot interrupt actions that are already in progress though, like between a player rolling their die and moving all of the spaces they rolled. 
+Egg
+
+Before you start a race that features the Egg, the player that controls the egg draws three new racer cards. They will then choose one of the three cards. The power from the card you chose becomes the Egg's power. This includes any "before race" powers.
+Using the Egg's ability
+The Egg player draws three cards before they start the race. They can choose to use the Cheerleader's, Flip Flop's, or the Third Wheel's power during the upcoming race.
+
+You will still move the Egg token around the racetrack for the race.
+Flip Flop
+
+Instead of rolling for your main move, you can choose to swap spaces with another racer. This counts as a warp, and not a move with regards to triggering powers. If the Flip Flop player chooses to swap spaces, they will not roll the die.
+Flip Flop's power
+The Flip Flop player decides to use their power instead of rolling the die. They will swap places with the Inchworm.
+
+When switching spaces, the Flip Flop never occupies the same space as the racer they are swapping with. The two racers swap at the same time so they don't share a space. 
+Genius
+
+Before you roll the die for your main move, predict which number you will roll. If you roll the number you predicted, you get to take another turn after you complete your current turn. 
+Genius power
+The Genius player predicted that they would roll a four. They ended up rolling a four, so they will complete their current turn and then take another turn.
+
+Should the Genius be racing against Skipper and the Genius player correctly guesses that they will roll a one, the Skipper player will take the next turn since their power triggers after the Genius.
+
+If you are playing where you control multiple racers in a race, if you guess correctly only the Genius racer gets to take another turn. 
+Gunk
+Gunk
+
+Gunk's power is passive. Every other racer subtracts one from their main move each turn for the entire race that Gunk is in. This only impacts the amount of spaces that the racer moves. It does not change the number that the racer rolled.
+Hare
+
+When rolling a die, the Hare adds two to their main move. If the Hare starts their turn alone in the lead, they will skip their main move. 
+Hare power
+Since the Hare is currently in the lead, they will not take their main move this turn.
+Heckler
+
+The Heckler needs to pay attention to other racer's turns. Should any racer end their turn within one space of where they started their turn, the Heckler gets to move forward two spaces. 
+Heckler using their power
+The Gunk player only moves forward one space on their turn. Because of this, the Heckler gets to use their special power. They will move their token forward two spaces.
+Huge Baby
+
+If any racer shares a space with the Huge Baby, they will be pushed back one space behind the Huge Baby. The only exception is when all of the racers are on the Start space.
+Huge Baby using their power
+The Huge Baby is on the same space as the Hypnotist. The Huge Baby pushes the Hypnotist back one space.
+
+When moving racers one space behind Huge Baby, that does not count as a move to trigger powers. 
+
+Should Huge Baby land on Banana's space, they will send them back one space. This triggers Banana's ability and the Huge Baby trips. 
+Hypnotist
+
+Before the Hypnotist takes their main move, they can choose another racer and warp them to the same space as the Hypnotist. 
+Hypnotist ability
+Before they take their main move, the Hypnotist decides to move the Leaptoad back to their space.
+Inchworm
+
+Should any other racer roll a one for their main move, they do not get to move forward the one space. Instead the Inchworm moves forward the one space. 
+Using the Inchworm's power
+One of the other players rolled a one on their die. The Inchworm moves forward one space instead of the player that rolled the one.
+
+If a player rolls a one and the Inchworm and Skipper are both in the race, the Inchworm first moves one space. The Skipper then takes their turn. 
+Lackey
+
+Should any other racer roll a six, the Lackey also gets to move forward two spaces. The Lackey moves before the racer that rolled a six.
+Lackey power
+One of the other player's rolled a six on their die. The Lackey gets to move forward two spaces.
+Leaptoad
+
+When moving the Leaptoad skips any spaces that have other racers on them. The spaces that are skipped over don't count towards the number of spaces you moved. If the Leaptoad should move backwards, they will also skip over occupied spaces as well. 
+Using the Leaptoad's power
+The Leaptoad rolled a four. They will use one move to jump to the space in front of Legs, and one space to move past the Third Wheel. They will then move forward two more spaces.
+Legs
+
+Instead of rolling the die for their main move, Legs can choose to just move five spaces. This counts as their main move so it is impacted by Gunk and the Coach. 
+Legs power
+Instead of rolling the die, the Legs player decides to move forward five spaces.
+Loveable Loser
+
+Before they roll the die for their main move, check to see if the Loveable Loser is alone in last place. If they are alone in last place, they get to take a one point chip. 
+Lovable Loser
+The Lovable Loser is currently in last place. They will receive a one point chip since they are in last place.
+Magician
+
+The Magician can reroll their main move up to two times. If they use both rerolls, they must use whatever they roll on their last roll. 
+Magician power
+The Magician rolled a two on their die. They decide to reroll the die hoping for a larger number.
+Mastermind
+
+At the start of the Mastermind's first turn, they will guess who they think will win the race. If they guess correctly, the race immediately ends. The Mastermind immediately places second in the race. 
+Mastermind's prediction
+The Mastermind predicted that the Hare would win the race. Since the Hare won the race, the Mastermind immediately takes second place.
+
+The Mastermind can predict that they will win the race. If they get first in the race, they receive the reward for first and second place.
+M.O.U.T.H.
+
+Should M.O.U.T.H stop on a space that has exactly one other racer on it, they will eliminate that other racer from the current race. 
+M.O.U.T.H eliminating a player
+The M.O.U.T.H. player stopped on a space that only has the Genius on it. Because the Genius is the only other racer on the space, they will be eliminated from the race.
+
+Should M.O.U.T.H. eliminate enough racers that there are not enough for someone to finish second, no one gets points for second in the race. The corresponding silver rosette is discarded. 
+
+If there is ever only one racer left in a race, the remaining racer gets the top remaining place. Should none of the racers have finished the race yet, they get first. If one racer has already finished, they get second. 
+Party Animal
+
+Before the Party Animal takes their main move, all racers move one space towards the Party Animal. For each racer that shares a space with the Party Animal, the Party Animal adds one to their main move. 
+Party Animal using their power
+Before they take their turn the Party Animal uses their power. All of the racers move one space closer to the Party Animal. The Blimp and Magician move to the Party Animal's space. The Leaptoad moves to space 20. Since there are two other racers on the Party Animal's space, the Party Animal adds two to their main move.
+
+Should Huge Baby get moved to the Party Animal due to the Party Animal's ability, everyone except for the Huge Baby moves back one space. 
+Rocket Scientist
+
+The Rocket Scientist rolls their die for their main move. They can then choose to double what they rolled on the die. If they choose to double what they rolled, they move the corresponding number of spaces. After they finish moving though, they will trip. 
+Using the Rocket Scientist's power
+The Rocket Scientist rolled a five on their die. They decide to use their power which moves them ten spaces forward. They will trip after completing their movement.
+
+This power is optional. You can choose not to double your roll. 
+Romantic
+
+Whenever any racer stops on a space that has exactly one other racer, the Romantic gets to move forward two spaces. 
+Using the Romantic's power
+The Copy Cat stopped on the Rocket Scientist's space. Because they landed on a space that only has one other racer, the Romantic moves forward two spaces.
+
+Should two racers end up moving together to a new space, the Romantic's power triggers twice (once for each racer).
+Scoocher
+
+Whenever any other racer uses their power, the Scoocher moves forward one space. 
+Scoocher's power
+One of the other racer's used their power. Scoocher gets to move forward one space.
+
+Should Gunk be in the race, the Scoocher moves forward one space each time the Gunk's ability reduces a racer's main move by one space. 
+
+If the Dicemonger is in the race, the Scoocher moves forward each time a player rerolls their die. 
+
+Each time the Leaptoad skips a space, the Scoocher gets one space. Should the Leaptoad jump two or more spaces on their turn, the Scoocher gets one space for each space the Leaptoad skips. 
+
+Each time the Magician chooses to reroll, the Scoocher moves forward one space. 
+Sisyphus
+
+Before the race begins, the Sisyphus racer takes four one point chips. 
+
+Every time the Sisyphus player rolls a six for their main move, instead of moving they will warp back to the Start space. The player also loses one point chip. Should the player end up rolling more than four sixes, they will continue to lose one point chip for each six as long as they still have any chips left. 
+Sisyphus' power
+The Sisyphus player rolled a six on their die. They have to return one of their one point chips. They will also move back to the Start.
+
+After warping back to the Start space, the Sisyphus player does not get their main move. 
+Skipper
+
+Whenever anyone rolls a one for their main move, the Skipper gets to take the next turn. After the Skipper completes their turn, the player on their left takes the next turn. 
+Skipper power
+One of the other player's rolled a one. After the current player finishes their turn, the Skipper gets to take the next turn.
+
+Should the Skipper roll a one for their main move, they get to take another turn. 
+
+If you are playing where each player controls multiple racers, if a one is rolled the Skipper takes the next turn followed by the other racer controlled by the same player as the Skipper. 
+Stickler
+
+All of the other racers can only cross the finish line by exact count. If a racer would overshoot the finish line by any amount with their move, they don't move forward at all. This applies to movement from main moves, and powers. 
+Using the Stickler's power
+The Dicemonger rolled a three, but is only two spaces away from the finish. Because of the Stickler, the Dicemonger can't reach the finish line because they didn't roll the exact number they needed to reach the end.
+Suckerfish
+
+Should a racer on the Suckerfish's space move, the Suckerfish can choose to move with them to their new space. If the Suckerfish starts moving with a racer, they have to stay with that racer until they finish their full move. 
+Suckerfish power
+It is the Legs' turn, and they roll a three. The Suckerfish player decides to move forward three spaces along with Legs.
+
+The Suckerfish can use their power to cross the finish line. The racer that the Suckerfish is following finishes before the Suckerfish. For example if the racer they are following finishes first, the Suckerfish gets second. If the racer they are following gets second, the Suckerfish does not receive anything since they finished third. 
+Third Wheel
+
+Before the Third Wheel uses their main move, they can warp to any space that has exactly two racers on it. They will then take their main move after warping. 
+Using the Third Wheel's power
+Before they take their main move, the Third Wheel decides to use their power to move to the space that has the Egg and the Alchemist.
+Twin
+
+Before starting the race, the Twin can pick any racer who won a previous race. They will copy the winning racer's power for this race. This includes "before race" powers. 
+Twin power
+The three racer's along the bottom won the first three races. The Twin player can choose one of the three winner's powers to use in the next race.
