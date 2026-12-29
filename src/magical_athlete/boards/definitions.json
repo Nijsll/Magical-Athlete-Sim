@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "boards": {
+    "mild-mile": {"finish": 30, "corners": [12, 15], "effects": {}},
+    "wild": {
+      "finish": 30,
+      "corners": [12, 15],
+      "effects": {
+        "1": ["star", 1], "5": ["trip", 0], "7": ["arrow", 3],
+        "11": ["arrow", 1], "13": ["star", 1], "16": ["arrow", -4],
+        "17": ["trip", 0], "23": ["arrow", 2], "24": ["arrow", -2],
+        "26": ["trip", 0]
+      }
+    }
+  }
+}
