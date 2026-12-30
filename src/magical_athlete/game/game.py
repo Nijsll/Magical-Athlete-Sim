@@ -20,7 +20,7 @@ def play(names, boards, rng, policy, log, stats, game_index):
     game = GameState(tuple(names))
     for index, board in enumerate(boards):
         log.race = index
-        race = Race(names, board, rng, lambda **e: log.write(**e), policy)
+        race = Race(names, board, rng, lambda **e: log.write(**e), policy, quiet=log.quiet)
         log.write("race_start", details=dict(board=board, racers=list(names)))
         places = race.run()
         points = {r.name: r.points for r in race.racers}

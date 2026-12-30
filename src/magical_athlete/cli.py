@@ -2,7 +2,9 @@
 import argparse
 import hashlib
 import json
+import math
 import platform
+import time
 from importlib.resources import files
 from pathlib import Path
 from magical_athlete import __version__
@@ -10,9 +12,18 @@ from magical_athlete.engine.model import BOARDS
 from magical_athlete.racers.registry import RACERS
 from magical_athlete.game.game import DEFAULT_BOARDS
 from magical_athlete.reporting.events import EventLog, Console
+from magical_athlete.reporting.markdown import write_report
 from magical_athlete.simulation.batch import run_game
 from magical_athlete.simulation.statistics import Statistics
 from magical_athlete.strategies.policy import BaselinePolicy
+
+
+def default_log_dir():
+    """Use the source project's logs directory, or the working directory when installed."""
+    project = Path(__file__).resolve().parents[2]
+    if (project / "pyproject.toml").is_file() and (project / "src" / "magical_athlete").is_dir():
+        return project / "logs"
+    return Path.cwd() / "logs"
 
 
 def board_hash():
@@ -51,7 +62,7 @@ def parser():
     sub = p.add_subparsers(dest="command")
     s = sub.add_parser("simulate", help="Run a seeded batch")
     s.add_argument("--mode", choices=["full","verbose","short","fast","none"], default="short")
-    s.add_argument("--games", type=int, default=2)
+    s.add_argument("--games", type=int)
     s.add_argument("--seed", type=int, default=42)
     s.add_argument("--format", choices=["game","race"], default="game")
     s.add_argument("--board", choices=sorted(BOARDS), default="mild-mile")
@@ -61,12 +72,18 @@ def parser():
     s.add_argument("--policy", choices=["baseline"], default="baseline")
     s.add_argument("--reroll-threshold", action="append", default=[], metavar="RACER=N")
     s.add_argument("--balanced", action="store_true", help="Rotate starting seats within sampled groups")
-    s.add_argument("--log-dir", default="logs")
+    s.add_argument("--all-assignments", action="store_true",
+                   help="Run every ordered assignment exactly once")
+    s.add_argument("--log-dir", default=default_log_dir())
+    s.add_argument("--log-level", choices=["full", "results"], default="full",
+                   help="Save every event or only game and race results")
     s.add_argument("--summary", help="Write aggregate JSON to this path")
+    s.add_argument("--report", help="Write a checkpointed Markdown report to this path")
     r = sub.add_parser("replay", help="Replay one game from a log")
     r.add_argument("log")
     r.add_argument("--game", type=int, default=0, help="Zero-based game index")
-    r.add_argument("--log-dir", default="logs")
+    r.add_argument("--log-dir", default=default_log_dir())
+    r.add_argument("--log-level", choices=["full", "results"], default="full")
     r.add_argument("--mode", choices=["full","verbose","short","fast","none"], default="verbose")
     a = sub.add_parser("analyze", help="Summarize a JSONL log")
     a.add_argument("log", nargs="+", help="One or more JSONL logs to compare")
@@ -151,12 +168,16 @@ def main(argv=None):
         indices = [a.game]
         seed, pool, size, boards = cfg["seed"], cfg["pool"], cfg["players"], cfg["boards"]
         thresholds, balanced = cfg["thresholds"], cfg["balanced"]
+        exhaustive = cfg.get("exhaustive", False)
     else:
-        if a.games < 1:
-            p.error("games must be positive")
         pool = [n.strip() for n in a.pool.split(",")] if a.pool else list(RACERS)
         if len(set(pool)) != len(pool) or any(n not in RACERS for n in pool) or len(pool) < a.players:
             p.error("Pool must contain enough distinct eligible racer names")
+        if a.all_assignments and (a.games is not None or a.balanced):
+            p.error("--all-assignments sets the game count and cannot be combined with --games or --balanced")
+        a.games = math.perm(len(pool), a.players) if a.all_assignments else (a.games if a.games is not None else 2)
+        if a.games < 1:
+            p.error("games must be positive")
         if a.format == "race" and a.boards:
             p.error("--boards is for game format; use --board for a race")
         boards = ([a.board] if a.format == "race" else
@@ -168,25 +189,40 @@ def main(argv=None):
         except ValueError as exc:
             p.error(str(exc))
         seed, size, balanced = a.seed, a.players, a.balanced
+        exhaustive = a.all_assignments
         indices = range(a.games)
     policy = BaselinePolicy(thresholds)
     console = Console(a.mode)
     stats = Statistics()
     log = None
     status = 0
+    started = time.perf_counter()
+    report_path = getattr(a, "report", None)
+    config = None
+    complete = False
     try:
-        log = EventLog(a.log_dir)
-        log.write("config", details=dict(version=__version__, board_hash=board_hash(),
+        log = EventLog(a.log_dir, a.log_level)
+        config = dict(version=__version__, board_hash=board_hash(),
                   engine_hash=engine_hash(), python=platform.python_version(),
                   seed=seed, pool=pool, players=size, boards=boards, thresholds=thresholds,
-                  policy=policy.name, balanced=balanced, games=(cfg["games"] if a.command == "replay" else a.games)))
-        log.listener = console.event
+                  policy=policy.name, balanced=balanced, exhaustive=exhaustive, log_level=a.log_level,
+                  games=(cfg["games"] if a.command == "replay" else a.games))
+        log.write("config", details=config)
+        if report_path:
+            write_report(report_path, stats, config, log.path, "Running", 0)
+        if a.mode in ("full", "verbose"):
+            log.listener = console.event
         for offset, index in enumerate(indices):
-            game = run_game(seed, index, pool, size, boards, policy, log, stats, balanced)
+            game = run_game(seed, index, pool, size, boards, policy, log, stats, balanced, exhaustive)
             console.game_result(index, game.scores, game.races)
+            if report_path and (offset + 1) % 10000 == 0:
+                log.file.flush()
+                write_report(report_path, stats, config, log.path, "Running", time.perf_counter() - started)
+                print(f"Completed {stats.games:,} games", flush=True)
             if offset + 1 < len(indices):
                 console.between_games()
         log.write("run_end", details=dict(complete=True))
+        complete = True
     except (EOFError, KeyboardInterrupt):
         status = 1
         if log:
@@ -203,5 +239,14 @@ def main(argv=None):
                 print(f"Log flush failed: {exc}")
                 status = 1
             print(f"Log: {log.path}")
+        if report_path and config and log:
+            try:
+                write_report(report_path, stats, config, log.path,
+                             "Complete" if complete and status == 0 else "Incomplete",
+                             time.perf_counter() - started)
+                print(f"Report: {report_path}")
+            except OSError as exc:
+                print(f"Report write failed: {exc}")
+                status = 1
     show(stats, getattr(a, "summary", None))
     return status

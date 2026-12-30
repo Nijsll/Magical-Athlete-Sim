@@ -79,6 +79,19 @@ class IntegrationTests(unittest.TestCase):
             last = read_log(next(Path(root).glob("*.jsonl")))[-1]
             self.assertFalse(last["details"]["complete"])
 
+    def test_results_only_preserves_outcomes(self):
+        with tempfile.TemporaryDirectory() as root:
+            _, full = self.run_cli(Path(root)/"full", "none")
+            _, compact = self.run_cli(Path(root)/"compact", "none", ("--log-level", "results"))
+            def outcomes(events):
+                return [(e["event_type"], e["game"], e["race"], e["details"]) for e in events
+                        if e["event_type"] in ("game_start", "race_result", "game_result")]
+            self.assertEqual(outcomes(full), outcomes(compact))
+            self.assertLess(len(compact), len(full))
+            self.assertNotIn("roll", [e["event_type"] for e in compact])
+            self.assertEqual(analyze(next((Path(root)/"full").glob("*.jsonl"))).summary(),
+                             analyze(next((Path(root)/"compact").glob("*.jsonl"))).summary())
+
     def test_balanced_pairs_and_seats(self):
         pool = list("ABCDE")
         seats, pairs = Counter(), Counter()
@@ -89,10 +102,27 @@ class IntegrationTests(unittest.TestCase):
         self.assertEqual(set(seats.values()), {6})
         self.assertEqual(set(pairs.values()), {9})
 
+    def test_exhaustive_assignments_and_report(self):
+        pool = list("ABCDE")
+        groups = [tuple(assignment(42, i, pool, 4, exhaustive=True)) for i in range(math.perm(5, 4))]
+        self.assertEqual(set(groups), set(itertools.permutations(pool, 4)))
+        with tempfile.TemporaryDirectory() as root:
+            report = Path(root) / "report.md"
+            with redirect_stdout(StringIO()):
+                code = main(["simulate", "--mode", "none", "--all-assignments", "--players", "3",
+                             "--pool", "Alchemist,Blimp,Hare", "--log-level", "results",
+                             "--log-dir", root, "--report", str(report)])
+            self.assertEqual(code, 0)
+            self.assertIn("6 / 6 games", report.read_text(encoding="utf-8"))
+            self.assertIn("Every ordered assignment exactly once", report.read_text(encoding="utf-8"))
+            events = read_log(next(Path(root).glob("*.jsonl")))
+            self.assertEqual(len({tuple(e["details"]["racers"]) for e in events
+                                  if e["event_type"] == "game_start"}), 6)
+
     def test_stopped_race_keeps_points_and_later_races(self):
         class FakeRace:
             calls = 0
-            def __init__(self, names, *args):
+            def __init__(self, names, *args, **kwargs):
                 from magical_athlete.engine.model import Racer
                 self.racers = [Racer(n) for n in names]
                 self.stopped = FakeRace.calls == 0

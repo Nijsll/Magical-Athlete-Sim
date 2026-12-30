@@ -7,7 +7,7 @@ dist/
 .pytest_cache/
 .coverage
 htmlcov/
-logs/
+/logs/
 *.log
 .idea/
 .vscode/

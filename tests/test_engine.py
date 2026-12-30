@@ -175,8 +175,23 @@ class AbilityTests(unittest.TestCase):
         self.assertEqual(triggers[:2], ["Inchworm","Skipper"])
 
     def test_dicemonger_reroll(self):
-        _, rs, events = one_turn(["A","Dicemonger","B"], (2,5))
-        self.assertEqual((rs[0].position, rs[1].position), (5,1))
+        _, rs, events = one_turn(["A","Dicemonger","B"], (2,5), positions=(1,0,0))
+        self.assertEqual((rs[0].position, rs[1].position), (6,1))
+        self.assertTrue(any(e["event_type"] == "reroll" for e in events))
+
+    def test_dicemonger_cannot_be_used_when_tied_or_ahead(self):
+        for position in (1, 2):
+            with self.subTest(dicemonger_position=position):
+                _, rs, events = one_turn(["A", "Dicemonger", "B"], (2, 5),
+                                         positions=(1, position, 0))
+                self.assertEqual(rs[0].position, 3)
+                self.assertEqual(rs[1].position, position)
+                self.assertFalse(any(e["event_type"] == "reroll" for e in events))
+
+    def test_magician_can_still_use_own_rerolls(self):
+        _, rs, events = one_turn(["Magician", "Dicemonger", "B"], (2, 5),
+                                 positions=(1, 2, 0))
+        self.assertEqual(rs[0].position, 6)
         self.assertTrue(any(e["event_type"] == "reroll" for e in events))
 
     def test_genius_and_mastermind(self):

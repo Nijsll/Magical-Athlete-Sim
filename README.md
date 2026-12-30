@@ -30,8 +30,11 @@ Use `--help` or `simulate --help` for options.
 - `--pool` accepts comma-separated racer names. The default includes every eligible racer.
 - `--reroll-threshold "Magician=4"` overrides the baseline threshold of 3 for a racer. Repeat the option for multiple racers.
 - `--balanced` rotates each sampled group through starting seats. Over a full cycle of all combinations, each pair and seat occurs equally often. Short batches may remain uneven.
-- `--log-dir` selects the log directory. Every run streams a unique UTF-8 JSONL file.
+- Logs default to the project's `logs/` folder, which Git ignores. `--log-dir` overrides the location. Every run streams a unique UTF-8 JSONL file.
 - `--summary results.json` exports aggregate results and intervals.
+- `--log-level results` saves configuration, assignments, race and game results, and stop diagnostics. It skips individual turns, rolls, moves and decisions. The default is `full`.
+
+For large batches, use `magical-athlete simulate --mode none --log-level results --games 10000 --seed 123 --balanced`.
 
 ## Console modes
 
@@ -43,7 +46,7 @@ Use `--help` or `simulate --help` for options.
 | fast | One line per game | None |
 | none | Final aggregate only | None |
 
-All modes write the same simulation events. Interrupting a prompt marks the run incomplete. A logging failure stops the run.
+All console modes produce the same outcomes. At full log level they write the same events. Interrupting a prompt marks the run incomplete. A logging failure stops the run.
 
 ## Replay and analysis
 

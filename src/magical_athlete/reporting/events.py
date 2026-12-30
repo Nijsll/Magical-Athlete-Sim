@@ -5,7 +5,13 @@ from pathlib import Path
 
 
 class EventLog:
-    def __init__(self, directory):
+    RESULT_EVENTS = frozenset({"config", "game_start", "race_start", "race_result",
+                               "game_result", "run_end", "stopped"})
+
+    def __init__(self, directory, level="full"):
+        if level not in ("full", "results"):
+            raise ValueError("Unknown log level")
+        self.level = level
         self.run_id = uuid.uuid4().hex
         directory = Path(directory)
         directory.mkdir(parents=True, exist_ok=True)
@@ -15,7 +21,15 @@ class EventLog:
         self.game = self.race = self.turn = None
         self.listener = None
 
+    @property
+    def quiet(self):
+        return self.level == "results" and self.listener is None
+
     def write(self, event_type, actor=None, turn=None, details=None, **extra):
+        if self.level == "results" and event_type not in self.RESULT_EVENTS:
+            if self.listener:
+                self.listener(dict(event_type=event_type, actor=actor, details=details or {}))
+            return None
         self.sequence += 1
         event = dict(run_id=self.run_id, sequence=self.sequence, game=self.game,
                      race=self.race, turn=turn if turn is not None else self.turn,
