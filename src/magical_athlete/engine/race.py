@@ -20,13 +20,14 @@ def resolving(method):
 
 
 class Race:
-    def __init__(self, names, board, rng, emit=lambda **kw: None, policy=None, dice=None):
+    def __init__(self, names, board, rng, emit=lambda **kw: None, policy=None, dice=None, quiet=False):
         if len(set(names)) != len(names) or len(names) < 3:
             raise ValueError("A race needs at least three distinct racers")
         self.racers = [Racer(n) for n in names]
         self._names = frozenset(names)
         self.board = BOARDS[board] if isinstance(board, str) else board
         self.rng, self.emit = rng, emit
+        self.quiet = quiet
         self.policy = policy or BaselinePolicy()
         self.dice = dice or (lambda: rng.randint(1, 6))
         self.turn = 0
@@ -70,6 +71,8 @@ class Race:
             self.move(r, 1)
 
     def event(self, kind, actor=None, **details):
+        if self.quiet and kind != "stopped":
+            return
         self.emit(event_type=kind, actor=actor, turn=self.turn, details=details)
 
     def active(self):
@@ -490,7 +493,9 @@ class Race:
                             roll = self.roll(r)
                             limit = 2 if a == "Magician" else 0
                             for attempt in range(100):
-                                allowed = attempt < limit or bool(self.with_ability("Dicemonger"))
+                                allowed = attempt < limit or any(
+                                    d.position < r.position for d in self.with_ability("Dicemonger")
+                                )
                                 if not allowed:
                                     break
                                 reroll = self.policy.reroll(r.name, roll)
